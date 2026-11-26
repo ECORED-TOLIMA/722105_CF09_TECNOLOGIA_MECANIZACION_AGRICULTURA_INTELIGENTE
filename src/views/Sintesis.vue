@@ -2,13 +2,12 @@
 .curso-main-container.pb-3
   BannerInterno(icono="fas fa-sitemap" titulo="Síntesis")
   .container.tarjeta.tarjeta--blanca.p-4.p-md-5
-    p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris eu tincidunt erat. Fusce cursus mauris in nulla egestas vulputate. Phasellus viverra accumsan libero, sed luctus diam maximus euismod. Mauris sem risus, tincidunt vel libero in, lobortis commodo ante. Sed pulvinar luctus orci in rhoncus. Nulla ut dapibus risus, ac tempor est. Donec nulla augue, vehicula quis malesuada vitae, fermentum non nisi. Donec tincidunt nibh a magna bibendum rutrum. 
-    
+    p El componente formativo aborda la coordinación de actividades agropecuarias mecanizables mediante la planeación, la programación, la implementación, la evaluación y la mejora del plan operativo. Comprende la identificación de las labores, sus características y condiciones de ejecución, los niveles de planeación y la estimación de tiempos y capacidad de trabajo de las máquinas. Asimismo, desarrolla los diagramas, los cronogramas, la ruta crítica, la asignación de recursos y las técnicas de gestión del tiempo. Integra la formulación de objetivos y metas, la elaboración del presupuesto, la comunicación de responsabilidades, el registro de la ejecución y el manejo de contingencias. También contempla la selección y medición de indicadores, la interpretación de datos y la sistematización de experiencias para generar aprendizajes. Finalmente, incluye las herramientas de análisis, el seguimiento, la evaluación de resultados, la elaboración de informes y la formulación de acciones de mejora verificables mediante evidencias, con el propósito de sustentar decisiones y fortalecer la coordinación, la seguridad, la calidad y el uso eficiente de los recursos.
 
     .row.justify-content-center
-      .col-lg-10.mb-5.bgs.p-4.brad
+      .col-lg-12.mb-5.bgs.p-4.brad
         figure
-          img(src="@/assets/curso/sintesis.svg", alt="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris eu tincidunt erat. Fusce cursus mauris in nulla egestas vulputate. Phasellus viverra accumsan libero, sed luctus diam maximus euismod. Mauris sem risus, tincidunt vel libero in, lobortis commodo ante. Sed pulvinar luctus orci in rhoncus. Nulla ut dapibus risus, ac tempor est. Donec nulla augue, vehicula quis malesuada vitae, fermentum non nisi. Donec tincidunt nibh a magna bibendum rutrum. ")
+          img(src="@/assets/curso/sintesis.svg", alt="El mapa sintetiza la coordinación de actividades agropecuarias mecanizables en cinco temas: actividades agropecuarias mecanizables y fundamentos de planeación; herramientas para organizar y programar las actividades; elaboración e implementación del plan operativo; indicadores y sistematización de la información; y análisis, seguimiento, evaluación y acciones de mejora. Estos contenidos se articulan para orientar la toma de decisiones y fortalecer la gestión de las labores agropecuarias.")
       .col-auto
         a.anexo.mb-5(:href="obtenerLink('/downloads/Sintesis.pdf')" target="_blank")
           .anexo__icono

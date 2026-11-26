@@ -1,17 +1,19 @@
 @use 'variables' as *
+
+// 01. PORTADA: decoraciones y animaciones del banner
 .banner-principal-decorativo
   &-1
     animation: float1 2.8s ease-in-out infinite alternate
     position: absolute
-    top: 68%
-    left: -10%
-    width: 20%
+    top: 20%
+    left: -1%
+    width: 25%
   &-2
-    animation: float1 2.5s ease-in-out infinite alternate
+    animation: float1 2.3s ease-in-out infinite alternate
     position: absolute
-    top: 30%
+    top: 70%
     right: 10%
-    width: 20%
+    width: 25%
 
 
 @keyframes float1
@@ -21,16 +23,31 @@
   100%
     transform: translateY(0px)
 
-.col-lg-7.col-xxl-5.ps-4.ps-sm-5.py-4.py-sm-5.banner-principal__info
-  flex: 0 0 auto !important
-  width: 58.33333333% !important
-.banner-principal__img 
-  padding-bottom: 0 !important;
-//.banner-principal__row .banner-principal__img 
-//    width: 33%;
+// 02. VISIBILIDAD: utilidades globales para escritorio y móvil
+// Modulo versión escritorio/movil
+@media (min-width:1400px)
+  .movil2
+    display: inline
+@media (min-width: 992px)
+  .desktop 
+    display: inline
+  .movil 
+    display: none
+@media (max-width: 991px)
+  .movil 
+    display: inline
+  .desktop 
+    display: none
     
-.banner-principal p, .banner-principal h1, .banner-principal h2, .banner-principal h3, .banner-principal h4, .banner-principal h5, .banner-principal h6
-  color: $white !important  
+// 03. BANNER: colores y fondos compartidos
+.banner-principal .tarjeta
+  background-position: left 50% !important
+
+.banner-principal__row .banner-principal__img
+  width: 485.5px !important 
+    
+.banner-principal h1, .banner-principal h2, .banner-principal h3, .banner-principal h4, .banner-principal h5, .banner-principal h6, .banner-principal p
+  color: $black !important 
 
 .boton *, .boton--sm *,
 .barra-avance__boton--regresar span
@@ -40,13 +57,40 @@
 .banner-interno__titulo h5, .banner-interno__titulo h6
   color: $color-sistema-texto !important  
 .titulo-principal.color-acento-contenido .titulo-principal__numero span
-  color: $white !important
+  color: $black !important
 figcaption 
     font-weight: normal !important
 
 .banner-interno__titulo__icono i
-    color: $color-acento-botones !important;
+  color: $color-primario !important
 
+.banner-interno__titulo__icono
+  background-color: $color-acento-botones
+
+.banner-principal
+  .banner-principal__row
+    transform: translateY(35px)
+
+.banner-principal
+  .container.tarjeta
+    background-image: url("../assets/curso/portada/fondo-banner-principal.png")
+    background-size: 100% 100% !important
+    background-position: center
+    min-height: 520px
+    @media (max-width: $bp-max-md)
+      background-image: url("../assets/curso/portada/fondo-banner-principal-md.png") !important
+      overflow: visible !important
+      background-size: 100% 100% !important
+    @media (max-width: $bp-max-xs)
+      background-image: url("../assets/curso/portada/fondo-banner-principal-sm.png") !important
+      overflow: visible !important
+      background-size: 100% 100% !important
+
+.banner-interno__fondo
+  background-image: url("../assets/curso/portada/banner.png") !important
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
 
 /**************************************************************/
 /***CUSTOM STYLES***/
@@ -64,6 +108,999 @@ figcaption
 .bg-color
   &-1
     background-color: $color-primario
+
+// 04. CAJONES: paleta común (no modificar sin revisar otros temas)
+.cajon.C01
+  background-color: #F8EDD3
+
+.cajon.C02
+  background-color: #EEFFDB
+
+.cajon.C03
+  background-color: #1A5307
+
+.cajon.C04
+  background-color: #FEB241
+  border-radius: 40px
+
+.cajon.C05
+  background-color: #EEFFDB
+  border-radius: 40px
+
+.cajon-metodologias
+  width: 100%
+  max-width: 760px
+  margin-left: auto
+  margin-right: auto
+  border-radius: 40px
+
+.cajon.C04.cajon-metodologias--grupos
+  width: 100%
+  max-width: 100%
+  padding: .4rem 1rem !important
+  margin-left: auto
+  margin-right: auto
+  border-radius: 40px
+
+  p
+    font-size: 1rem
+    line-height: 1.4
+
+@media (max-width: 767.98px)
+  .cajon.C04.cajon-metodologias--grupos
+    padding: .6rem 1rem !important
+
+.cajon.C05.cajon-metodologias--grupos
+  width: 100%
+  max-width: 100%
+  padding: .4rem 1rem !important
+  margin-left: auto
+  margin-right: auto
+  border-radius: 40px
+
+  p
+    font-size: 1rem
+    line-height: 1.4
+
+@media (max-width: 767.98px)
+  .cajon.C05.cajon-metodologias--grupos
+    padding: .6rem 1rem !important
+
+.tema1-rv .tema1-bloque-intro
+  background-color: #1A5307 !important
+
+.img-bg-01
+  background-image: url("../assets/curso/temas/t1/img-01.png") !important
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
+
+.img-bg-02
+  background-image: url("../assets/curso/temas/t4/img-10.png") !important
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
+
+.img-bg-03
+  background-image: url("../assets/curso/temas/t5/img-10.png") !important
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
+
+.img-bg-04
+  background-image: url("../assets/curso/temas/t5/img-31.png") !important
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
+
+.tarjeta--C02
+  background-image: url('../assets/curso/temas/t1/fondo-tarjeta.png')
+  background-repeat: no-repeat     
+  background-position: center      
+  background-size: cover
+
+.tarjeta--C03
+  background-color: #E8D5D5
+
+.slyder-f__btn i
+  color: #982C03 !important
+
+@media (max-width: 575.98px)
+  .tema2-rv .tema2-slyder-diagnostico
+    padding: 1rem !important
+
+  .tema1-rv .slyder-etapas-bg .tarjeta--C02
+    padding: 1rem !important
+
+.recurso-presupuesto
+  width: 100%
+  background-color: #BDF4A2
+  overflow: hidden
+
+  &__contenido
+    padding: 1.8rem 1.6rem
+    display: flex
+    flex-direction: column
+    justify-content: center
+    position: relative
+    z-index: 1
+
+  &__icono
+    display: block
+    width: 76px
+    height: auto
+
+  &__imagen
+    position: relative
+    min-height: 290px
+
+    img
+      position: absolute
+      inset: 0
+      width: 100%
+      height: 100%
+      object-fit: cover
+      object-position: center
+      display: block
+
+@media (max-width: 991.98px)
+  .recurso-presupuesto
+    &__contenido
+      padding: 1.5rem
+
+    &__imagen
+      min-height: 240px
+
+@media (max-width: 575.98px)
+  .recurso-presupuesto
+    &__contenido
+      padding: 1.2rem
+
+    &__imagen
+      min-height: 190px
+
+    &__icono
+      width: 65px
+
+.recurso-presupuesto--codificacion
+  .recurso-presupuesto__contenido
+    padding: 1.3rem 1.5rem
+    justify-content: flex-start
+    gap: 1.2rem
+
+  .recurso-presupuesto__imagen
+    min-height: 260px
+
+    img
+      object-fit: cover
+      object-position: center
+
+@media (max-width: 991.98px)
+  .recurso-presupuesto--codificacion
+    .recurso-presupuesto__contenido
+      padding: 1.5rem
+      gap: 1rem
+
+    .recurso-presupuesto__imagen
+      min-height: 240px
+
+@media (max-width: 575.98px)
+  .recurso-presupuesto--codificacion
+    .recurso-presupuesto__contenido
+      padding: 1.2rem
+      gap: 1rem
+
+    .recurso-presupuesto__imagen
+      min-height: 190px
+
+@media (min-width: 992px)
+  .recurso-presupuesto--codificacion
+    .recurso-presupuesto__imagen
+      min-height: 0
+
+.tabla-metodologias
+  table
+    width: 100%
+
+  thead
+    tr
+      background-color: #FFE8CE !important
+
+  tbody
+    tr
+      background-color: #FFFFFF
+
+      &:nth-child(odd)
+        background-color: #F6F6F6 !important
+
+  th
+    color: #12263F
+    font-weight: 700
+    text-align: center
+    vertical-align: middle
+
+  td
+    color: #12263F
+    vertical-align: middle
+
+    b
+      font-weight: 700
+
+@media (max-width: 575.98px)
+  .tabla-metodologias
+    th,
+    td
+      font-size: .9rem
+      line-height: 1.35
+      padding: .7rem .6rem
+
+// Los cuatro encabezados de tablas tienen tres columnas del mismo ancho.
+.tema1-rv .tabla-metodologias thead th
+  width: 33%
+
+// En pantallas angostas, una tabla de tres columnas necesita ancho mínimo legible.
+// Se permite desplazar SOLO la tabla, sin mover el contenido de la página.
+@media (max-width: 767.98px)
+  .tema1-rv .tabla-metodologias
+    overflow-x: auto
+    -webkit-overflow-scrolling: touch
+
+    table
+      min-width: 720px
+
+.recurso-funciones-mantenimiento
+  width: 100%
+  overflow: hidden
+  border-radius: 0
+
+  &__imagen
+    width: 100%
+    margin: 0 !important
+    padding: 0
+
+    img
+      display: block
+      width: 100%
+      height: 240px
+      object-fit: cover
+      object-position: center center
+
+  &__texto
+    width: 100%
+    background-color: #BFF5A5
+    padding: 1rem 1.3rem
+
+    p
+      margin: 0
+      line-height: 1.5
+      color: #12263F
+
+// Responsive: tabletas y pantallas medianas
+@media (max-width: 991.98px)
+  .recurso-funciones-mantenimiento
+    &__imagen
+      img
+        height: 210px
+
+    &__texto
+      padding: 1rem 1.2rem
+
+// Responsive: móviles
+@media (max-width: 575.98px)
+  .recurso-funciones-mantenimiento
+    &__imagen
+      img
+        height: 160px
+        object-position: center center
+
+    &__texto
+      padding: 1rem
+
+.acordion
+  .acordion__activo
+    background-color: #F8EDD3
+  .acordion__accion__btn--b
+    background-color: #982C03  
+    border: none
+    color: #ffffff
+  .acordion__accion__btn--a
+    background-color: #982C03
+    border: none
+    color: #ffffff
+
+//- Listas
+.lista-ul li, ol.lista-ol li, .lista-ul--color li, .ol.lista-ol--cuadro li, .lista-ol--cuadro li, .lista-ul--separador li
+  display: flex
+
+
+// RECURSO - Ejemplo de planeación de labores
+// Diseño exclusivo de 4 columnas de imagen + 6 de texto
+
+.recurso-labores__imagen
+  width: 100%
+  height: 100%
+  background-color: #BFF5A5
+  display: flex
+  align-items: center
+  justify-content: center
+
+  figure
+    width: 100%
+    height: 100%
+    margin: 0
+
+  img
+    display: block
+    width: 100%
+    height: 100%
+    object-fit: contain
+
+.recurso-labores__contenido
+  background-color: #F8EDD3
+  padding: 2rem
+  height: 100%
+  display: flex
+  flex-direction: column
+  justify-content: center
+
+  p
+    line-height: 1.5
+
+.recurso-labores__titulo
+  display: inline-block
+  align-self: flex-start
+  background-color: #FFB241
+  color: #000
+  font-size: 1rem
+  font-weight: 700
+  padding: .4rem .65rem
+  margin-bottom: 1rem
+
+// TABLETAS Y MOVILES
+// La imagen se oculta desde el Pug con d-none.d-lg-block
+
+@media (max-width: 991.98px)
+  .recurso-labores__contenido
+    padding: 1.5rem
+
+@media (max-width: 575.98px)
+  .recurso-labores__contenido
+    padding: 1.25rem
+
+  .recurso-labores__titulo
+    line-height: 1.4
+
+.figura-flujo-ajuste
+  figure
+    margin-left: 0 !important
+    margin-right: 0 !important
+
+    img
+      display: block
+      width: 100%
+      margin-left: 0 !important
+      margin-right: 0 !important
+
+.titulo01
+  position: relative
+  left: -2%
+  background-color: #FFC96D
+  border-radius: 20px
+  h3
+    color: black
+  @media screen and ( max-width: $bp-max-lg )
+    left: -3%
+  @media screen and ( max-width: $bp-max-sm )
+    left: -4%
+
+.tema1-rv .tema1-titulo-icono-col
+  z-index: 2
+
+.tema1-rv .tema1-titulo-repuestos
+  z-index: 1
+
+.tema1-rv .tema1-titulo-icono
+  width: 45px
+  max-width: 100%
+  height: auto
+
+.recurso-costos-fondo
+  position: relative
+  box-sizing: border-box
+  width: calc(100% + 6rem)
+  margin-left: -3rem
+  margin-right: -3rem
+  padding: 1.5rem 3rem 1rem
+  background-color: #F1FFE5
+  background-image: url('../assets/curso/temas/t1/fondo.png')
+  background-size: 100% 100%
+  background-position: center center
+  background-repeat: no-repeat
+  overflow: hidden
+
+  > p
+    position: relative
+    z-index: 1
+
+  .recurso-intro-sin-img-console
+    position: relative
+    z-index: 1
+    margin-bottom: 0 !important
+
+  figure
+    margin-bottom: 0
+
+  img
+    max-width: 100%
+    height: auto
+
+
+// Responsive: pantallas menores a 768px
+@media (max-width: 767.98px)
+  .recurso-costos-fondo
+    width: calc(100% + 3rem)
+    margin-left: -1.5rem
+    margin-right: -1.5rem
+    padding: 1.2rem 1.5rem
+    background-size: 100% 100%
+
+
+// Responsive: móviles
+@media (max-width: 575.98px)
+  .recurso-costos-fondo
+    padding: 1rem 1.5rem
+
+    .recurso-intro-sin-img-console
+      margin-bottom: 0 !important
+
+      > .col
+        min-width: 0
+
+
+// ==================================================
+// TEMA 1 - ESTIMACION DEL TIEMPO DE TRABAJO
+// Estilos exclusivos de este recurso
+// No modifica .recurso-costos-fondo global
+// ==================================================
+
+// 1. Imagen del reloj
+.recurso-costos-fondo--tiempo
+  .recurso-tiempo__imagen
+    width: 100%
+    margin: 0
+
+    img
+      display: block
+      width: 100%
+      height: auto
+      max-width: 100%
+      object-fit: contain
+
+  // 2. Contenido y formulas
+  .recurso-tiempo__contenido
+    width: 100%
+
+    > p
+      margin-bottom: 1rem
+
+  .recurso-tiempo__formula
+    width: 100%
+    background-color: #FFFFFF
+    border-radius: 40px
+    padding: .75rem 1rem
+    margin-bottom: 1rem
+    text-align: center
+    overflow-wrap: anywhere
+
+    p
+      font-weight: 700
+      color: #12263F !important
+      line-height: 1.5
+
+  // 3. Nota informativa inferior
+  .recurso-tiempo__nota
+    background-color: #BFF5A5
+    padding: 1.5rem
+    width: 100%
+
+    p
+      line-height: 1.6
+
+// ==================================================
+// 4. EJEMPLO APLICADO - RASTRILLADA
+// ==================================================
+
+.recurso-tiempo-ejemplo
+  .recurso-tiempo-ejemplo__imagen
+    width: 100%
+    height: 100%
+    background-color: #BFF5A5
+
+    figure
+      width: 100%
+      height: 100%
+      margin: 0
+
+    img
+      display: block
+      width: 100%
+      height: 100%
+      object-fit: contain
+
+  .recurso-tiempo-ejemplo__contenido
+    background-color: #F8EDD3
+    height: 100%
+    padding: 2rem
+    display: flex
+    flex-direction: column
+    justify-content: center
+
+    > p
+      line-height: 1.6
+      margin-bottom: 1rem
+
+    > p:last-child
+      margin-bottom: 0
+
+  .recurso-tiempo-ejemplo__titulo
+    background-color: #1A5307
+    color: #FFFFFF !important
+    font-size: 1rem
+    font-weight: 700
+    padding: .4rem .65rem
+    margin-bottom: 1rem
+    line-height: 1.4
+
+    // Variante exclusiva para el titulo de abastecimiento
+    &.recurso-tiempo-ejemplo__titulo--naranja
+      background-color: #FFB241
+      color: #000000 !important
+
+  .recurso-tiempo-ejemplo__resultado
+    background-color: #FFFFFF
+    border-radius: 40px
+    padding: .7rem 1rem
+    text-align: center
+    margin-bottom: 1rem
+
+    p
+      color: #12263F !important
+      font-weight: 700
+      overflow-wrap: anywhere
+
+// ==================================================
+// 5. RESPONSIVE - TABLETAS Y MOVILES
+// Imagenes ocultas desde Pug con d-none.d-lg-block
+// ==================================================
+
+@media (max-width: 991.98px)
+  .recurso-costos-fondo--tiempo
+    .recurso-tiempo__contenido
+      width: 100%
+
+    .recurso-tiempo__nota
+      padding: 1.25rem
+
+  .recurso-tiempo-ejemplo
+    .recurso-tiempo-ejemplo__contenido
+      padding: 1.5rem
+
+@media (max-width: 575.98px)
+  .recurso-costos-fondo--tiempo
+    .recurso-tiempo__formula
+      padding: .75rem
+      line-height: 1.5
+
+    .recurso-tiempo__nota
+      padding: 1rem
+
+  .recurso-tiempo-ejemplo
+    .recurso-tiempo-ejemplo__contenido
+      padding: 1.25rem
+
+    .recurso-tiempo-ejemplo__resultado
+      padding: .75rem
+
+
+// ==================================================
+// TEMA 2 - RECURSO DE DIAGRAMAS
+// Ajuste exclusivo de altura y espacio interior
+// No afecta otros recursos-presupuesto
+// ==================================================
+
+@media (min-width: 992px)
+  .recurso-presupuesto--diagramas
+    .recurso-presupuesto__contenido
+      padding: 1.3rem 1.5rem
+      justify-content: center
+
+    .recurso-presupuesto__imagen
+      min-height: 0
+
+//- Código pasosb
+.tarjeta--BG02
+  background-image: url("../assets/curso/temas/t2/fondo-pasos.png")
+  background-size: cover
+  background-repeat: no-repeat
+  margin-inline: -3rem !important
+  @media (max-width: $bp-max-sm)
+    margin-inline: -1.5rem !important
+
+.linea-tiempo-c__header__btn, .pasos-b__header__btn--left, .pasos-b__header__btn--right, .linea-tiempo-c__header__btn--left, .linea-tiempo-c__header__btn--right
+  background-color: #982C03
+  color: #ffff !important
+  border: none !important
+
+.pasos-b__header__item--before .pasos-b__header__item__dot
+  background-color: #E8CB91
+  border-color: #E8CB91
+
+.pasos-b__header__item__dot i
+  color: #000 !important
+
+.pasos-b__header__item--before .pasos-b__header__item__line-container:before, .pasos-b__header__item--before .pasos-b__header__item__line-container:after
+  background-color: #9D9D9D
+
+.pasos-b__header__item--active .pasos-b__header__item__line-container:before
+  background-color: #9D9D9D
+
+
+// ==================================================
+// TEMA 2 - TARJETAS DE TIPOS DE DIAGRAMAS
+// Mismo ancho y altura adaptable al contenido
+// Sin modificar otros recursos
+// ==================================================
+
+.recurso-caracteristicas-cortas
+  > .col-lg-4
+    display: flex
+
+  .recurso-caracteristicas-cortas__item
+    display: flex
+    flex-direction: column
+    flex: 1 1 auto
+    width: 100%
+    max-width: none
+
+    > .tarjeta
+      width: 100%
+      flex: 1 1 auto
+      min-width: 0
+      box-sizing: border-box
+
+// TABLETAS - Centrar tercera tarjeta
+@media (min-width: 768px) and (max-width: 991.98px)
+  .recurso-caracteristicas-cortas
+    > .col-lg-4:last-child
+      margin-left: auto
+      margin-right: auto
+
+
+
+// ==================================================
+// RECURSO SELECCION - SVG 74 x 74 px
+// Ancho total equivalente a 8 columnas
+// Solo afecta a este recurso
+// ==================================================
+
+.recurso-seleccion
+  .recurso-seleccion__texto
+    background-color: #F8EDD3
+    min-height: 74px
+    padding: 1rem 1.25rem
+    display: flex
+    align-items: center
+    justify-content: center
+    box-sizing: border-box
+
+    p
+      margin: 0
+      text-align: center
+      line-height: 1.5
+      color: #12263F
+
+@media (min-width: 992px)
+  .recurso-seleccion
+    .recurso-seleccion__icono
+      flex: 0 0 74px
+      width: 74px
+      max-width: 74px
+      align-items: center
+      justify-content: center
+
+      figure
+        width: 74px
+        height: 74px
+        margin: 0
+
+      img
+        display: block
+        width: 74px
+        height: 74px
+        max-width: 100%
+        object-fit: contain
+
+    .recurso-seleccion__texto
+      flex: 0 0 calc(66.666667% - 74px)
+      width: calc(66.666667% - 74px)
+      max-width: calc(66.666667% - 74px)
+
+@media (max-width: 991.98px)
+  .recurso-seleccion
+    .recurso-seleccion__texto
+      width: 100%
+      min-height: 70px
+      padding: 1rem 1.25rem
+
+@media (max-width: 575.98px)
+  .recurso-seleccion
+    .recurso-seleccion__texto
+      min-height: auto
+      padding: 1rem
+
+/////// Estilo tarjeta SlyderA ---------------------------------------------
+
+.tarjeta
+  &--BG01
+    background-image: url("../assets/curso/temas/t2/fondo-slyder-a.png")
+    margin-inline: -3rem !important
+    overflow: hidden
+    @media (max-width: $bp-max-sm)
+      margin-inline: -1.5rem !important
+    figure
+      z-index: -1 !important
+
+.tarjeta--FBG01
+  box-shadow: none !important
+  background-size: cover
+  background-repeat: no-repeat
+  background-position: center
+  background-color: #FFFFFF !important
+
+.slider-fix-bleed
+  position: relative
+
+  .slyder-a
+    background: transparent !important
+
+  .slyder-a__contenido
+    background: transparent !important
+    padding: 0 !important
+
+  .slyder-a__item
+    background: transparent !important
+
+  .row
+    margin-left: auto !important
+    margin-right: auto !important
+    max-width: 1100px  
+
+.slider-fix-bleed .row
+  background: #ffffff
+  border-radius: 20px
+  padding: 2rem
+
+////////// Estilo botonera SlyderA --------------------------------------------------
+
+.slyder-a__btn--sigt, .slyder-a__btn--atrs
+  background-color: #982C03
+  border: none !important
+  background-repeat: no-repeat
+  background-position: center
+  background-image: url("../assets/componentes/arrow_v2.svg")
+  opacity: 1
+  @media (max-width: $bp-max-xs)
+    width: 35px
+    height: 35px
+
+.slyder-a__bullets__item
+  background-color: #982C03
+  border: none !important
+  @media (max-width: 450px)
+    margin: 0 5px
+  @media (max-width: 400px)
+    margin: 0 4px
+  
+.slyder-a__tipo-b .slyder-a__btn--sigt
+  transform: rotate(0deg) !important
+
+.slyder-a__tipo-b .slyder-a__btn--atrs
+  transform: rotate(180deg) !important
+
+.slyder-a__bullets__item--active, .acordion__accion__btn--a
+  background-color: #E8CB91
+  border: none !important
+
+// - Linea de Tiempo D
+.linea-tiempo-d.color-acento-botones.especial
+  .linea-tiempo-d__item--selected
+    .linea-tiempo-d__item__content
+      background-color: #F8EDD3 !important 
+    .tarjeta.tarjeta--gris
+      background-color: #982C03
+      span
+        color: $black
+  .linea-tiempo-d__item--selected .linea-tiempo-d__item__content__title
+    span
+      color: #000 !important
+  .linea-tiempo-d__item__content.tarjeta.tarjeta--gris
+    background-color: #E8D5D5
+
+.tarjeta.tarjeta--gris
+  background-color: #E8D5D5
+
+.linea-tiempo-d__item__number
+  span
+    color: #000 !important
+    font-weight: bold
+
+.linea-tiempo-d.color-acento-botones.especial
+  .linea-tiempo-d__item--selected
+    .linea-tiempo-d__item__number
+      span
+        color: #FFFFFF !important
+
+@media (max-width: 575.98px)
+  .linea-tiempo-d.color-acento-botones.especial
+    .linea-tiempo-d__item--selected
+      .linea-tiempo-d__item__content__title
+        display: flex !important
+        align-items: center !important
+        min-height: 50px !important
+        padding-top: .85rem !important
+        padding-bottom: .55rem !important
+        margin-bottom: .65rem !important
+
+        span
+          display: block !important
+          line-height: 1.25 !important
+          white-space: normal !important
+          margin: 0 !important
+          padding: 0 !important
+
+
+// ==================================================
+// TEMA 2 - RUTA CRITICA
+// SVG y texto en proporcion 1:5
+// Ajuste exclusivo de este recurso
+// ==================================================
+
+.recurso-ruta-critica
+  .recurso-ruta-critica__icono
+    display: block
+    width: 100%
+    max-width: 90px
+    height: auto
+
+.tema3-rv .tema3-bloque-intro
+  background-color: #1A5307 !important
+
+.tema4-rv .tema4-bloque-intro
+  background-color: #1A5307 !important
+
+.tema5-rv .tema5-bloque-intro
+  background-color: #1A5307 !important
+
+.img-bg-05
+  background-image: url("../assets/curso/temas/t3/img-03.png") !important
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
+
+.tarjeta--azul
+  background-color: #E8D5D5
+
+.recurso-mantenimiento-img
+  background-image: url('../assets/curso/temas/t3/img-12.png')
+  background-position: center
+  background-size: cover
+  background-repeat: no-repeat
+
+.recurso-mantenimiento-img2
+  background-image: url('../assets/curso/temas/t5/img-03.png')
+  background-position: center
+  background-size: cover
+  background-repeat: no-repeat
+
+// 22. AVISOS CON ÍCONO: imagen y párrafo verde
+.recurso-valores-icono
+  margin: 0
+  width: 100%
+  display: flex
+  align-items: center
+  justify-content: center
+
+  img
+    display: block
+    width: 80px
+    max-width: 100%
+    height: auto
+
+.recurso-valores-texto
+  background-color: #BFF5A5
+  min-height: 80px
+  height: 100%
+  padding: 1rem 1.25rem
+  display: flex
+  align-items: center
+
+  p
+    margin: 0
+    color: #12263F
+
+
+@media (max-width: 991.98px)
+  .recurso-valores-texto
+    min-height: 75px
+    padding: 1rem
+
+
+@media (max-width: 575.98px)
+  .recurso-valores-texto
+    min-height: auto
+    padding: 1rem
+
+@media (max-width: 575.98px)
+  .tema4-rv .tema4-tarjetas-programacion .tarjeta-numerada
+    padding: 1.5rem !important
+
+//- Ajuste tarjetas de color
+.tarjeta-numerada.color-primario
+  border: 3px solid #A0E57E
+.tarjeta-numerada.color-acento-contenido
+  border: 3px solid #E8CB91
+.tarjeta-numerada.color-acento-contenido .tarjeta-numerada__numero
+  background-color: #E8CB91
+.tarjeta-numerada.color-acento-contenido.especial
+  border-color: #FEB241
+  border: 3px solid #FEB241
+.tarjeta-numerada.color-acento-contenido.especial .tarjeta-numerada__numero
+  background-color: #FEB241
+.tarjeta-numerada.color-acento-botones.especial
+  border-color: #FFA698
+  border: 3px solid #FFA698
+.tarjeta-numerada.color-acento-botones.especial .tarjeta-numerada__numero
+  background-color: #FFA698
+.tarjeta-numerada.color-acento-botones.especial .tarjeta-numerada__numero div
+  color: #000 !important
+
+.recurso-tiempo__nota
+  background-color: #BFF5A5
+  padding: 1.5rem
+  width: 100%
+
+  p
+    line-height: 1.6
+
+@media (max-width: 991.98px)
+  .recurso-tiempo__nota
+    padding: 1.25rem
+
+@media (max-width: 575.98px)
+  .recurso-tiempo__nota
+    padding: 1rem
+
+.lista-ol--cuadro__vineta
+  color: #000 !important
+  font-weight: bold
+
+.recurso-tiempo__nota2
+  background-color: #1A5307
+  padding: 1.5rem
+  width: 100%
+
+  p
+    line-height: 1.6
+    color: #fff !important
+
+@media (max-width: 991.98px)
+  .recurso-tiempo__nota2
+    padding: 1.25rem
+
+@media (max-width: 575.98px)
+  .recurso-tiempo__nota2
+    padding: 1rem
+
 
 
 
