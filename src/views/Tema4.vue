@@ -47,8 +47,8 @@
                 .col-lg-2.col-8.mb-lg-0.mb-4(data-aos="fade-right")
                   img(src='@/assets/curso/temas/t4/img-04.svg', alt="")
                 .col-lg-8(data-aos="fade-left")
-                  h3 Claridad
-                  p.mb-0 Contar con una definición y un método de cálculo comprensibles para quienes registran, procesan y consultan la información. Debe precisar qué se mide, cuáles datos se utilizan y en qué unidad se expresa el resultado, evitando interpretaciones diferentes.
+                  h3.text-start Claridad
+                  p.mb-0.text-start Contar con una definición y un método de cálculo comprensibles para quienes registran, procesan y consultan la información. Debe precisar qué se mide, cuáles datos se utilizan y en qué unidad se expresa el resultado, evitando interpretaciones diferentes.
               .row.justify-content-center
                 .col-lg-8.order-lg-1.order-2(data-aos="fade-right")
                   h3 Confiabilidad
@@ -59,8 +59,8 @@
                 .col-lg-2.col-8.mb-lg-0.mb-4(data-aos="fade-right")
                   img(src='@/assets/curso/temas/t4/img-06.svg', alt="")
                 .col-lg-8(data-aos="fade-left")
-                  h3 Oportunidad
-                  p.mb-0 Proporcionar resultados en el momento en que se necesitan para tomar decisiones. La frecuencia de actualización debe ajustarse al ritmo de las labores, de modo que permita detectar retrasos o dificultades y actuar antes de que afecten otras actividades.
+                  h3.text-start Oportunidad
+                  p.mb-0.text-start Proporcionar resultados en el momento en que se necesitan para tomar decisiones. La frecuencia de actualización debe ajustarse al ritmo de las labores, de modo que permita detectar retrasos o dificultades y actuar antes de que afecten otras actividades.
               .row.justify-content-center
                 .col-lg-8.order-lg-1.order-2(data-aos="fade-right")
                   h3 Comparabilidad
@@ -71,8 +71,8 @@
                 .col-lg-2.col-8.mb-lg-0.mb-4(data-aos="fade-right")
                   img(src='@/assets/curso/temas/t4/img-08.svg', alt="")
                 .col-lg-8(data-aos="fade-left")
-                  h3 Viabilidad
-                  p.mb-0 Obtener y procesar la información con el personal, el tiempo y las herramientas disponibles. El esfuerzo de medición debe guardar relación con la utilidad del indicador, aprovechando los registros existentes y evitando solicitar datos que no contribuyan a las decisiones del plan.
+                  h3.text-start Viabilidad
+                  p.mb-0.text-start Obtener y procesar la información con el personal, el tiempo y las herramientas disponibles. El esfuerzo de medición debe guardar relación con la utilidad del indicador, aprovechando los registros existentes y evitando solicitar datos que no contribuyan a las decisiones del plan.
 
       p.mb-4 La tabla 8 presenta indicadores que pueden utilizarse en la coordinación de labores. Cada uno responde a una necesidad diferente y requiere interpretar sus resultados según las condiciones de ejecución:
 

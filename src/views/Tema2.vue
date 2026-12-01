@@ -89,7 +89,7 @@
       #t_2_2.titulo-segundo.color-acento-contenido(data-aos="flip-up")
         h2 2.2. Tipos de diagramas y aplicación en las actividades mecanizables
 
-      p.mb-4 La elaboración del cronograma comienza con la lista de actividades y sus dependencias. Después se estima la duración de cada labor, se revisan los recursos disponibles y se asignan fechas. Programar únicamente a partir del plazo deseado puede producir un calendario imposible de cumplir.
+      p.mb-4 La selección del diagrama depende de la pregunta que se necesita resolver. Representar las decisiones de un procedimiento exige una herramienta diferente de la utilizada para analizar dependencias o reducir desplazamientos.
 
       .row.justify-content-center.align-items-center.mb-4
         .col-lg-12.col-12
@@ -214,7 +214,7 @@
       .row.justify-content-center.align-items-center.mb-4
         .col-lg-8.col-12
           .cajon.C04.cajon-metodologias.cajon-metodologias--grupos.px-3.py-2.mb-0
-            p.mb-0.text-center(data-aos="fade-down") Los cronogramas pueden adoptar distintas formas según el alcance del trabajo:[
+            p.mb-0.text-center(data-aos="fade-down") Los cronogramas pueden adoptar distintas formas según el alcance del trabajo:
 
       .tarjeta--BG01.bg-fix-bleed.tema4-slyder-catalogos.p-4.px-md-5.mb-4
         .tarjeta.tarjeta--FBG01.p-4.p-lg-5.slider-fix-bleed
@@ -420,8 +420,8 @@
                 .col-lg-2.col-8.mb-lg-0.mb-4(data-aos="fade-right")
                   img(src='@/assets/curso/temas/t2/img-23.svg', alt="")
                 .col-lg-8(data-aos="fade-left")
-                  h3 Bloques de tiempo
-                  p.mb-0 Reserva periodos para actividades específicas, como inspecciones, abastecimiento o revisión de registros. Ayuda a evitar que las tareas de apoyo queden sin espacio en la jornada.
+                  h3.text-start Bloques de tiempo
+                  p.mb-0.text-start Reserva periodos para actividades específicas, como inspecciones, abastecimiento o revisión de registros. Ayuda a evitar que las tareas de apoyo queden sin espacio en la jornada.
               .row.justify-content-center
                 .col-lg-8.order-lg-1.order-2(data-aos="fade-right")
                   h3 Listas de verificación
@@ -432,8 +432,8 @@
                 .col-lg-2.col-8.mb-lg-0.mb-4(data-aos="fade-right")
                   img(src='@/assets/curso/temas/t2/img-25.svg', alt="")
                 .col-lg-8(data-aos="fade-left")
-                  h3 Agrupación de tareas compatibles
-                  p.mb-0 Reúne actividades que comparten ubicación o recursos para reducir desplazamientos. Su aplicación debe respetar las condiciones técnicas de los materiales y equipos.
+                  h3.text-start Agrupación de tareas compatibles
+                  p.mb-0.text-start Reúne actividades que comparten ubicación o recursos para reducir desplazamientos. Su aplicación debe respetar las condiciones técnicas de los materiales y equipos.
               .row.justify-content-center
                 .col-lg-8.order-lg-1.order-2(data-aos="fade-right")
                   h3 Delegación

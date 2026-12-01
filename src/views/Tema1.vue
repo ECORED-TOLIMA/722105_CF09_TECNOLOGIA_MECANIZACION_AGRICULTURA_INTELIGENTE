@@ -107,7 +107,7 @@
                   th(data-aos="fade-down") Verificación necesaria
               tbody
                 tr
-                  td(data-aos="fade-down") Verificación necesaria
+                  td(data-aos="fade-down") Labor requerida.
                   td(data-aos="fade-down") Resultado esperado y condiciones técnicas de ejecución.
                 tr
                   td(data-aos="fade-down") Terreno e infraestructura.

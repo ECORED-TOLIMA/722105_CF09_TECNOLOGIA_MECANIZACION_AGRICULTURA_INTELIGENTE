@@ -294,7 +294,7 @@
             img(src='@/assets/curso/temas/t5/img-12.png', alt='')
         .col.col-lg-7.col-12.order-lg-2.order-2
           .row.mb-0
-            .cajon.cajon.C01.color-secundario.px-4.py-4.mb-4
+            .cajon.cajon.C02.color-primario.px-4.py-4.mb-4
               p.mb-0 Los formatos establecen qué información se recogerá y cómo se organizará. Los registros son esos formatos diligenciados y constituyen evidencia de la ejecución. Su diseño debe facilitar el trabajo sin solicitar datos que no serán utilizados.
             .col-lg-auto.d-none.d-lg-block
               figure
@@ -472,7 +472,7 @@
             img(src='@/assets/curso/temas/t5/img-25.png', alt='')
         .col.col-lg-7.col-12.order-lg-2.order-2
           .row.mb-0
-            .cajon.cajon.C01.color-secundario.px-4.py-4.mb-4
+            .cajon.cajon.C02.color-primario.px-4.py-4.mb-4
               p.mb-0 Las acciones de mejora son medidas dirigidas a corregir dificultades, reducir riesgos o aumentar el desempeño. Su formulación debe apoyarse en el seguimiento y la evaluación para responder a necesidades identificadas.
             .col-lg-auto.d-none.d-lg-block
               figure
