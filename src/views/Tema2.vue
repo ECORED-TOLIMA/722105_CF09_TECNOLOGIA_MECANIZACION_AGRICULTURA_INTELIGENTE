@@ -108,7 +108,7 @@
                   th(data-aos="fade-down") Tipo de diagrama
                   th(data-aos="fade-down") Qué representa
                   th(data-aos="fade-down") Aplicación en la unidad productiva
-                  th(data-aos="fade-down") Qué permite identifica 
+                  th(data-aos="fade-down") Qué permite identificar 
               tbody
                 tr
                   td(data-aos="fade-down") #[b De flujo.]
@@ -263,7 +263,7 @@
           LineaTiempoD.color-acento-botones.especial.mb-4
             .row(numero="A" titulo="Precisar las actividades")
               .col-12.mb-0
-                p.mb-0 Comprobar la disponibilidad de máquinas, implementos, operarios e insumos.
+                p.mb-0 Identificar el trabajo, el lote o área y el resultado esperado.
             .row(numero="B" titulo="Establecer dependencias")
               .col-12.mb-0
                 p.mb-0 Reconocer qué debe terminar antes de iniciar otra labor.
@@ -328,7 +328,7 @@
                   td(data-aos="fade-down") Preparación y calibración terminadas.
                   td(data-aos="fade-down") Conjunto de siembra.
                   td(data-aos="fade-down") Operario de siembra.
-                  td(data-aos="fade-down") Días 5 y 4.
+                  td(data-aos="fade-down") Días 4 y 5.
 
       p.mb-4 El ejemplo muestra que algunas actividades pueden realizarse en paralelo. Sin embargo, si la preparación y la calibración requieren el mismo tractor, sus fechas deben ajustarse. La nivelación de recursos consiste en revisar y modificar las asignaciones para evitar que la demanda simultánea supere la disponibilidad.
 
@@ -387,7 +387,7 @@
         .col-lg-12
           figure
             .video
-              iframe(width="560" height="315" src="https://www.youtube.com/embed/vdPrCjWJSHo?si=X4NxENRo3LLXAua_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+              iframe(width="560" height="315" src="https://www.youtube.com/embed/rIJkncKJsYQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
 
       Separador
 

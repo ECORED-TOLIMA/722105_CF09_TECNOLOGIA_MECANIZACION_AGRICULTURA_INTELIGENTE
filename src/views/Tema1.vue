@@ -328,7 +328,7 @@
               .recurso-tiempo__formula
                 p.mb-0 Capacidad teórica (ha/h) = ancho de trabajo (m) × velocidad (km/h) ÷ 10
 
-              p La capacidad efectiva considera que durante la operación se presentan giros, superposiciones, ajustes y otras pérdidas de campo. Para estimarla, se multiplica la capacidad teórica por una eficiencia de campo expresada en forma decimal.
+              p La capacidad efectiva considera que durante la operación se presentan giros, superposiciones, ajustes y otras pérdidas de campo. Para estimarla, se multiplica la capacidad teórica por una eficiencia de campo expresada en forma decimal:
 
               .recurso-tiempo__formula
                 p.mb-0 Capacidad efectiva (ha/h) = capacidad teórica (ha/h) × eficiencia de campo
@@ -356,7 +356,7 @@
         .col-lg-6.col-12
           .recurso-tiempo-ejemplo__contenido
 
-            h4.recurso-tiempo-ejemplo__titulo Ejemplo aplicado: estimación del tiempo para una rastrillada:
+            h4.recurso-tiempo-ejemplo__titulo Ejemplo aplicado: estimación del tiempo para una rastrillada
 
             p Se requiere rastrillar 120 hectáreas y se dispone de un equipo con una capacidad efectiva estimada de 2,24 hectáreas por hora. El tiempo necesario se obtiene dividiendo el área entre esa capacidad:
 

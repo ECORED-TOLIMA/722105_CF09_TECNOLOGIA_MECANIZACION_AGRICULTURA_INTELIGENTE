@@ -379,6 +379,10 @@ export default {
     },
     {
       referencia:
+        'Hanna, H. M. (2016). Estimating the Field Capacity of Farm Machines (Ag Decision Maker, archivo A3-24). Iowa State University Extension and Outreach.',
+    },
+    {
+      referencia:
         'International Organization for Standardization. (2020). ISO 21502:2020. Gestión de proyectos, programas y carteras: orientación sobre la gestión de proyectos. ISO.',
     },
     {
@@ -387,15 +391,11 @@ export default {
     },
     {
       referencia:
-        'Organización de las Naciones Unidas para la Alimentación y la Agricultura. (s.f.). Mecanización agrícola sostenible. FAO.',
+        'Organización de las Naciones Unidas para la Alimentación y la Agricultura. (s. f.). Mecanización agrícola sostenible. FAO.',
     },
     {
       referencia:
         'Project Management Institute. (2021). Guía de los fundamentos para la dirección de proyectos (Guía del PMBOK) (7.ª ed.).',
-    },
-    {
-      referencia:
-        'Rosentrater, K. A. (2026). Estimación de la capacidad de campo de las máquinas agrícolas (Ag Decision Maker, archivo A3-24). Iowa State University Extension and Outreach.',
     },
   ],
   creditos: [

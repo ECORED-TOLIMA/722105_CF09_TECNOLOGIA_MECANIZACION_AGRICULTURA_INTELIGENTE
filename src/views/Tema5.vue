@@ -200,7 +200,7 @@
               .col-lg-5.col-12.recurso-presupuesto__imagen
                 img(src='@/assets/curso/temas/t5/img-08.png', alt='')
 
-      p.mb-4 El seguimiento y la evaluación se complementan, pero responden a preguntas diferentes. La tabla a continuación, presenta sus principales diferencias.
+      p.mb-4 El seguimiento y la evaluación se complementan, pero responden a preguntas diferentes. La tabla a continuación presenta sus principales diferencias.
 
       .row.justify-content-center.mb-4(data-aos="flip-up")
         .col.col-12
