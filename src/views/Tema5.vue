@@ -528,7 +528,7 @@
                 img.tema4-titulo-icono.m-auto(src='@/assets/curso/temas/t1/icono.svg' alt='')
             .col-lg-auto.col-9.titulo01.tema1-titulo-repuestos
               .p-1
-                h3.mb-0.ms-3 Ejemplo aplicado: análisis de una interrupción por falta de semilla:
+                h3.mb-0.ms-3 Ejemplo aplicado: análisis de una interrupción por falta de semilla
           
           p.mb-4 El problema inicial es que la sembradora se detuvo por falta de semilla. Para investigarlo, pueden plantearse las siguientes preguntas:
           ol.lista-ol--cuadro.lista-ol--separador
