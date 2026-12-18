@@ -241,7 +241,7 @@
         .col-lg-6.col-12
           .recurso-tiempo-ejemplo__contenido
 
-            h4.recurso-tiempo-ejemplo__titulo.recurso-tiempo-ejemplo__titulo--naranja Ejemplo aplicado: presupuesto parcial de la siembra:
+            h4.recurso-tiempo-ejemplo__titulo.recurso-tiempo-ejemplo__titulo--naranja Ejemplo aplicado: presupuesto parcial de la siembra
 
             p Si la capacidad efectiva estimada es de 2 hectáreas por hora, sembrar 20 hectáreas requiere 10 horas. Con una tarifa hipotética de servicio de $150.000 por hora, que incluye equipo, operario y combustible, el costo previsto del servicio es:
 

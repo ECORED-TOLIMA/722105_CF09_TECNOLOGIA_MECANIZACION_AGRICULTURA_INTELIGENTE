@@ -143,7 +143,7 @@
         .col-lg-7.col-12
           .recurso-tiempo-ejemplo__contenido
 
-            h4.recurso-tiempo-ejemplo__titulo.recurso-tiempo-ejemplo__titulo--naranja Ejemplo aplicado: priorización de interrupciones:
+            h4.recurso-tiempo-ejemplo__titulo.recurso-tiempo-ejemplo__titulo--naranja Ejemplo aplicado: priorización de interrupciones
 
             p Durante diez jornadas se registran 300 minutos de interrupción: 150 por espera de semilla, 90 por ajustes y 60 por otras causas. La espera de semilla representa el 50 % del tiempo registrado, por lo que constituye una prioridad de revisión.
 
@@ -263,7 +263,7 @@
         .col-lg-7.col-12
           .recurso-tiempo-ejemplo__contenido
 
-            h4.recurso-tiempo-ejemplo__titulo.recurso-tiempo-ejemplo__titulo--naranja Ejemplo aplicado: verificación del área registrada:
+            h4.recurso-tiempo-ejemplo__titulo.recurso-tiempo-ejemplo__titulo--naranja Ejemplo aplicado: verificación del área registrada
 
             p Un reporte indica que un tractor con rastra de 3,5 metros trabajó a 8 kilómetros por hora durante 8 horas y ejecutó 38 hectáreas. La capacidad teórica sería:
 
@@ -446,7 +446,7 @@
         .col-lg-8.col-12
           .recurso-tiempo-ejemplo__contenido
 
-            h4.recurso-tiempo-ejemplo__titulo.recurso-tiempo-ejemplo__titulo--naranja Ejemplo aplicado: redacción de una conclusión evaluativa: 
+            h4.recurso-tiempo-ejemplo__titulo.recurso-tiempo-ejemplo__titulo--naranja Ejemplo aplicado: redacción de una conclusión evaluativa 
 
             p Durante la semana evaluada se sembraron 16 de las 20 hectáreas programadas, con un cumplimiento del 80 % y una diferencia de 4 hectáreas pendientes. Los registros documentan interrupciones por espera de semilla y ajustes del equipo. Estos hechos deben analizarse junto con las horas disponibles y las condiciones del terreno para establecer su contribución al retraso.
 
@@ -596,7 +596,7 @@
         .col-lg-6.col-12
           .recurso-tiempo-ejemplo__contenido
 
-            h4.recurso-tiempo-ejemplo__titulo.recurso-tiempo-ejemplo__titulo--naranja Ejemplo aplicado: reducción de esperas por semilla:
+            h4.recurso-tiempo-ejemplo__titulo.recurso-tiempo-ejemplo__titulo--naranja Ejemplo aplicado: reducción de esperas por semilla
 
             p Los registros muestran un promedio de 50 minutos diarios de espera por semilla durante diez jornadas. La revisión de solicitudes y entregas confirma que no existe una programación común y que los pedidos se realizan cuando el insumo está próximo a agotarse.
 

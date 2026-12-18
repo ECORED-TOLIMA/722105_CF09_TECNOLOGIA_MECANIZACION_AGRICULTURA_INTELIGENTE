@@ -197,7 +197,7 @@
         .col-lg-7.col-12
           .recurso-tiempo-ejemplo__contenido
 
-            h4.recurso-tiempo-ejemplo__titulo.recurso-tiempo-ejemplo__titulo--naranja Ejemplo aplicado: cumplimiento del área programada:
+            h4.recurso-tiempo-ejemplo__titulo.recurso-tiempo-ejemplo__titulo--naranja Ejemplo aplicado: cumplimiento del área programada
 
             p Para una semana se programó sembrar 20 hectáreas y se registraron 16 hectáreas ejecutadas. El cumplimiento se calcula así:
 
@@ -282,7 +282,7 @@
         .col-lg-8.col-12
           .recurso-tiempo-ejemplo__contenido
 
-            h4.recurso-tiempo-ejemplo__titulo.recurso-tiempo-ejemplo__titulo--naranja Ejemplo aplicado: interpretación del avance acumulado:
+            h4.recurso-tiempo-ejemplo__titulo.recurso-tiempo-ejemplo__titulo--naranja Ejemplo aplicado: interpretación del avance acumulado
 
             p Se programó sembrar 20 hectáreas durante cinco días, a razón de 4 hectáreas diarias. Al terminar el segundo día se habían ejecutado 7 hectáreas, frente a 8 programadas; al finalizar el tercero, 9 frente a 12; y al cierre de la semana, 16 frente a 20.
 
@@ -457,7 +457,7 @@
         .col-lg-7.col-12
           .recurso-tiempo-ejemplo__contenido
 
-            h4.recurso-tiempo-ejemplo__titulo.recurso-tiempo-ejemplo__titulo--naranja Ejemplo aplicado: consolidación del consumo:
+            h4.recurso-tiempo-ejemplo__titulo.recurso-tiempo-ejemplo__titulo--naranja Ejemplo aplicado: consolidación del consumo
 
             p Un tractor consume 80 litros para trabajar 10 hectáreas en una jornada y 60 litros para trabajar 5 hectáreas en otra. El consumo conjunto se calcula con los totales:
 

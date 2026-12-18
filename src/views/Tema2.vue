@@ -468,7 +468,7 @@
 
         .col-lg-7.col-12
           .recurso-tiempo-ejemplo__contenido
-            h4.recurso-tiempo-ejemplo__titulo.recurso-tiempo-ejemplo__titulo--naranja Ejemplo aplicado: organización del abastecimiento:
+            h4.recurso-tiempo-ejemplo__titulo.recurso-tiempo-ejemplo__titulo--naranja Ejemplo aplicado: organización del abastecimiento
             p Durante varias jornadas, los tractores interrumpen el trabajo porque cada operario solicita combustible cuando está próximo a agotarse. Las solicitudes llegan en momentos distintos y el vehículo de abastecimiento repite desplazamientos entre la bodega y los lotes.
             p El coordinador revisa los consumos esperados y organiza el abastecimiento por zonas y franjas horarias, bajo condiciones seguras. Además, asigna un responsable y establece cómo comunicar necesidades adicionales. Así combina bloques de tiempo, agrupación de tareas y delegación para reducir esperas.
             p.mb-0 La programación debe conservar flexibilidad. Si cambian las condiciones del terreno o aparece una falla, se revisan las prioridades y se comunica el ajuste. Para valorar si la organización funciona, se pueden revisar los tiempos de espera, las interrupciones y las actividades pendientes al cierre de la jornada.
